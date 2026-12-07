@@ -14,7 +14,7 @@ for(int i = 0; i < planetCodes.Length; i++)
 
 }
 
-Console.WriteLine($"All code: {planetCodes.Length}");
+Console.WriteLine($"All codes: {planetCodes.Length}");
 Console.WriteLine($"Fist code: {planetCodes[0]}");
 Console.WriteLine($"Last code:{planetCodes.Length - 1}");
 
