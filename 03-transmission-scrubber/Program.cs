@@ -7,22 +7,12 @@ for(int i = 0; i < transmission.Length -1; i++)
     {
         markerCount++;
     
-        Console.WriteLine($"we found ? at index {i}");
+        Console.WriteLine($"We found ? at index {i}");
     }
-
 
 }
 
-
-
-
-
-
-
-
 Console.WriteLine($"Marker count: {markerCount}");
-
-
 
 //hvor mange ? som finnes
 //indeksene der ? forekommer
