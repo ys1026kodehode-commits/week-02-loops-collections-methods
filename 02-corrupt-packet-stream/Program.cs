@@ -5,6 +5,22 @@ foreach (string packet in packets)
 {
     // TODO: Bruk continue for CORRUPT.
     // TODO: Prosesser resten og øk processedCount.
+
+    if(packet == "CORRUPT")
+    {
+        continue;
+    }
+
+    Console.WriteLine($"Processed: {packet}");
+
+    processedCount++;
 }
 
+
 Console.WriteLine($"Processed packets: {processedCount}");
+
+
+
+//hopp over CORRUPT med continue
+//skriv Processed: ... for alle andre pakker
+//tell antall gyldige pakker
