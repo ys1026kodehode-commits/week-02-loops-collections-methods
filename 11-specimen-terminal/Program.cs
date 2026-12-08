@@ -31,7 +31,7 @@ while (true)
         
         foreach(string i in specimens)
         {
-            Console.WriteLine($"Specimen: {i}");
+            Console.WriteLine($"{i}");
         }
         Console.Write("");
         string? nvnRM = Console.ReadLine();
