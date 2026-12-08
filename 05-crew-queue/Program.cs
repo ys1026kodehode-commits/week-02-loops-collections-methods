@@ -14,7 +14,7 @@ Console.WriteLine($"Crew count: {crew.Count}");
 
 foreach(string i in crew)
 {
-    Console.WriteLine($"Antall: {i}");
+    Console.WriteLine($"Folk: {i}");
 }
 
 
