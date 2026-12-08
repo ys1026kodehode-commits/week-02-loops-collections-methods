@@ -14,5 +14,6 @@ for(int i = 0; i < transmission.Length -1; i++)
 
 Console.WriteLine($"Marker count: {markerCount}");
 
+
 //hvor mange ? som finnes
 //indeksene der ? forekommer
