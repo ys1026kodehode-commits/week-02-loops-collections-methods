@@ -30,11 +30,6 @@ foreach (string repair in repairs)
 }
 
 
-
-
-
-
-
 //hoppe over kansellerte jobber
 //nummerere bare jobbene som faktisk skal utføres fra 1 og oppover
 //skrive f.eks. Job 1: Replace antenna
